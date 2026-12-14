@@ -1,0 +1,7 @@
+/* Jednoduché písmo a odsazení celé stránky. */
+body { font-family: Arial, sans-serif; margin: 30px; }
+/* Mezera a prostor kolem obsahu políček. */
+input, select, button { margin: 8px; padding: 6px; }
+/* Čáry kolem buněk tabulky. */
+table { border-collapse: collapse; }
+th, td { border: 1px solid black; padding: 8px; }
